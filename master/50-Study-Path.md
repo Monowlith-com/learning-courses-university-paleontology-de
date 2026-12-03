@@ -1,8 +1,8 @@
 ---
 document_id: university_paleontology_de:studienweg
 series_id: university_paleontology_de:_index
-series_part: 23
-document_version: 1.0.1
+series_part: 27
+document_version: 1.0.2
 created: '2026-12-02'
 updated: '2026-12-03'
 title: Studienweg
@@ -38,6 +38,10 @@ license: CC BY-NC-SA 4.0 International
 - [M8 – Praxis, Daten und Forschungsprojekt](30-M08-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
 
 - [M9 – Vertiefung: Mikrofossilien und digitale Methoden](30-M09-L01.md) — Vertiefe die Verfahren anhand der Rechen- und Anwendungsbeispiele.
+
+- [M10 – Angewandte Methoden und Forschungsdesign](30-M10-L01.md) — Geländestrategie und Ichnologie sind Bachelor-Vertiefungen; Isotope und Nachweismodelle führen zur Master-Methodik.
+
+**Brücke zum Master:** Wiederhole relative und absolute Datierung, Systematik, Prozentrechnung, Logarithmen und Wahrscheinlichkeiten. Bearbeite M7 und M8 selbstständig; prüfe anschließend die Modelle in M10 mit eigenen synthetischen Daten. Vertiefte Geochemie, Statistik und betreute Labor-/Geländepraxis bleiben eigene Lernfelder.
 
 ## Selbstprüfung {#S2}
 

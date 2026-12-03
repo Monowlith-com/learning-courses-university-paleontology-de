@@ -2,7 +2,7 @@
 document_id: university_paleontology_de:_index
 series_id: university_paleontology_de:_index
 series_part: 2
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
 updated: '2026-12-03'
 title: Universität · Paläontologie
@@ -28,7 +28,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Ziel und Einstieg {#S1}
 
-Dieser kompakte zweisprachige Selbstlernkurs richtet sich an Studierende und Studieninteressierte auf Hochschul-Grundlagenniveau. Vorwissen: Grundkenntnisse in Biologie, Geologie, Prozentrechnung und elementarer Statistik. Die Lernziele sind, die grundlegenden Modelle zu erklären, Beispiele selbst nachzurechnen und Schlussfolgerungen an ihren Annahmen zu prüfen. 9 Module mit 20 Lektionen sind ausgearbeitet. Der Kurs verleiht keinen Hochschulabschluss.
+Dieser kompakte zweisprachige Selbstlernkurs richtet sich an Studierende und Studieninteressierte auf Hochschul-Grundlagenniveau. Vorwissen: Grundkenntnisse in Biologie, Geologie, Prozentrechnung und elementarer Statistik. Die Lernziele sind, die grundlegenden Modelle zu erklären, Beispiele selbst nachzurechnen und Schlussfolgerungen an ihren Annahmen zu prüfen. 10 Module mit 24 Lektionen sind ausgearbeitet. Der Kurs verleiht keinen Hochschulabschluss.
 
 ## Module und Lektionen {#S2}
 
@@ -94,6 +94,13 @@ Schwerpunkt: Provenienz, Inventarnummer, Hypothese, Stichprobenbias.
 - [M9-L1 – Mollusken und Ammoniten](30-M09-L01.md)
 - [M9-L2 – Foraminiferen, Radiolarien und Mikrofossilien](30-M09-L02.md)
 - [M9-L3 – Digitale Fossildaten und Rekonstruktion](30-M09-L03.md)
+
+### M10 – Angewandte Methoden und Forschungsdesign {#M10}
+
+- [M10-L1 – Geländestrategie, Probenahme und Präparation](30-M10-L01.md)
+- [M10-L2 – Ichnologie und fossiles Verhalten](30-M10-L02.md)
+- [M10-L3 – Stabile Isotope und Paläoklima](30-M10-L03.md)
+- [M10-L4 – Quantitative Forschungsmodelle und Nachweiswahrscheinlichkeit](30-M10-L04.md)
 
 ## Kursbegleitung {#S3}
 
