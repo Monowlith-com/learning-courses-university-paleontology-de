@@ -1,24 +1,27 @@
 ---
-document_id: "university_paleontology_de:quellenverzeichnis"
-series_id: "university_paleontology_de:_index"
-series_part: 21
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "Quellenverzeichnis"
-author: "Stephan Kühn"
-document_type: "Quellenverzeichnis"
-project_name: "Learning Courses"
-course: "Paläontologie"
-language: "de"
-group: "Kursmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kursbegleitung"
-categories: ["Bildung/Lernkurse", "Universität/Paläontologie"]
-keywords: ["Quellenverzeichnis"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-paleontology-de"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_paleontology_de:quellenverzeichnis
+series_id: university_paleontology_de:_index
+series_part: 24
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: Quellenverzeichnis
+author: Stephan Kühn
+document_type: Quellenverzeichnis
+project_name: Learning Courses
+course: Paläontologie
+language: de
+group: Kursmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kursbegleitung
+categories:
+- Bildung/Lernkurse
+- Universität/Paläontologie
+keywords:
+- Quellenverzeichnis
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-paleontology-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Quellenverzeichnis {#quellenverzeichnis}
@@ -45,3 +48,9 @@ Die Links dokumentieren die genutzte fachliche Orientierung. Die Beispiele, Rech
 - [Paleontological Research Institution, Earth@Home – Geologic Time Scale](<https://earthathome.org/geologic-time-scale/>) · Geologische Zeitabschnitte und ausgewählte Fossilnachweise · Zuletzt abgerufen: 2026-12-02 · [30-M06-L01](30-M06-L01.md), [30-M06-L02](30-M06-L02.md)
 - [Digital Encyclopedia of Ancient Life – 2.2 Building Trees](<https://www.digitalatlasofancientlife.org/learn/systematics/phylogenetics/building-trees/>) · Merkmalsdaten und Parsimonieverfahren · Zuletzt abgerufen: 2026-12-02 · [30-M03-L02](30-M03-L02.md)
 - [Digital Atlas of Ancient Life – Trilobita](<https://www.digitalatlasofancientlife.org/trilobita/>) · Trilobitenkörper, fossile Exemplare und morphologische Merkmale · Zuletzt abgerufen: 2026-12-02 · [30-M05-L01](30-M05-L01.md)
+- [National Park Service – Fossil Mollusks](https://www.nps.gov/articles/000/fossil-mollusks.htm) · Hintergrund und Vertiefung: Mollusken und Ammoniten; Beispiele und Aufgaben eigene Ausarbeitung · Zuletzt abgerufen: 2026-12-02 · [30-M09-L01](30-M09-L01.md)
+- [Natural History Museum – What is an ammonite?](https://www.nhm.ac.uk/discover/what-is-an-ammonite.html) · Hintergrund und Vertiefung: Mollusken und Ammoniten; Beispiele und Aufgaben eigene Ausarbeitung · Zuletzt abgerufen: 2026-12-02 · [30-M09-L01](30-M09-L01.md)
+- [British Geological Survey – Foraminifera](https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/foraminifera/) · Hintergrund und Vertiefung: Foraminiferen, Radiolarien und Mikrofossilien; Beispiele und Aufgaben eigene Ausarbeitung · Zuletzt abgerufen: 2026-12-02 · [30-M09-L02](30-M09-L02.md)
+- [Natural History Museum – Foraminifera collection](https://www.nhm.ac.uk/our-science/services/collections/palaeontology/foraminifera.html) · Hintergrund und Vertiefung: Foraminiferen, Radiolarien und Mikrofossilien; Beispiele und Aufgaben eigene Ausarbeitung · Zuletzt abgerufen: 2026-12-02 · [30-M09-L02](30-M09-L02.md)
+- [Palaeoverse Workshops – Data Acquisition](https://workshop.palaeoverse.org/2025-CPEG-workshop/03_acquisition/) · Hintergrund und Vertiefung: Digitale Fossildaten und Rekonstruktion; Beispiele und Aufgaben eigene Ausarbeitung · Zuletzt abgerufen: 2026-12-02 · [30-M09-L03](30-M09-L03.md)
+- [British Geological Survey – 3D palaeontological and petrological specimen scan data](https://www.data.gov.uk/dataset/dc3b4f47-a5d2-46ff-b554-3e8afbb9c6f6/3d-palaeontological-and-petrological-specimen-scan-data) · Hintergrund und Vertiefung: Digitale Fossildaten und Rekonstruktion; Beispiele und Aufgaben eigene Ausarbeitung · Zuletzt abgerufen: 2026-12-02 · [30-M09-L03](30-M09-L03.md)

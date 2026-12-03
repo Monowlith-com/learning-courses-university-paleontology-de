@@ -1,24 +1,27 @@
 ---
-document_id: "university_paleontology_de:studienweg"
-series_id: "university_paleontology_de:_index"
-series_part: 20
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "Studienweg"
-author: "Stephan Kühn"
-document_type: "Begleitmaterial"
-project_name: "Learning Courses"
-course: "Paläontologie"
-language: "de"
-group: "Kursmaterial"
-study_level: "Bachelor-Grundlagen"
-study_role: "Kursbegleitung"
-categories: ["Bildung/Lernkurse", "Universität/Paläontologie"]
-keywords: ["Studienweg"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-paleontology-de"
-license: "CC BY-NC-SA 4.0 International"
+document_id: university_paleontology_de:studienweg
+series_id: university_paleontology_de:_index
+series_part: 23
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: Studienweg
+author: Stephan Kühn
+document_type: Begleitmaterial
+project_name: Learning Courses
+course: Paläontologie
+language: de
+group: Kursmaterial
+study_level: Bachelor-Grundlagen
+study_role: Kursbegleitung
+categories:
+- Bildung/Lernkurse
+- Universität/Paläontologie
+keywords:
+- Studienweg
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-paleontology-de
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Studienweg {#studienweg}
@@ -33,6 +36,8 @@ license: "CC BY-NC-SA 4.0 International"
 - [M6 – Geschichte des Lebens und Krisen](30-M06-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
 - [M7 – Quantitative Paläobiologie](30-M07-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
 - [M8 – Praxis, Daten und Forschungsprojekt](30-M08-L01.md) — Löse die Aufgaben, bevor du den nächsten Abschnitt beginnst.
+
+- [M9 – Vertiefung: Mikrofossilien und digitale Methoden](30-M09-L01.md) — Vertiefe die Verfahren anhand der Rechen- und Anwendungsbeispiele.
 
 ## Selbstprüfung {#S2}
 
