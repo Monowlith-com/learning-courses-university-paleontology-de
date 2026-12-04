@@ -2,9 +2,9 @@
 document_id: university_paleontology_de:_index
 series_id: university_paleontology_de:_index
 series_part: 2
-document_version: 1.0.2
+document_version: 1.0.6
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Universität · Paläontologie
 author: Stephan Kühn
 document_type: Kursübersicht
@@ -28,7 +28,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Ziel und Einstieg {#S1}
 
-Dieser kompakte zweisprachige Selbstlernkurs richtet sich an Studierende und Studieninteressierte auf Hochschul-Grundlagenniveau. Vorwissen: Grundkenntnisse in Biologie, Geologie, Prozentrechnung und elementarer Statistik. Die Lernziele sind, die grundlegenden Modelle zu erklären, Beispiele selbst nachzurechnen und Schlussfolgerungen an ihren Annahmen zu prüfen. 10 Module mit 24 Lektionen sind ausgearbeitet. Der Kurs verleiht keinen Hochschulabschluss.
+Dieser kompakte zweisprachige Selbstlernkurs richtet sich an Studierende und Studieninteressierte auf Hochschul-Grundlagenniveau. Vorwissen: Grundkenntnisse in Biologie, Geologie, Prozentrechnung und elementarer Statistik. Die Lernziele sind, die grundlegenden Modelle zu erklären, Beispiele selbst nachzurechnen und Schlussfolgerungen an ihren Annahmen zu prüfen. 14 Module mit 34 Lektionen sind ausgearbeitet. Der Kurs verleiht keinen Hochschulabschluss.
 
 ## Module und Lektionen {#S2}
 
@@ -101,6 +101,29 @@ Schwerpunkt: Provenienz, Inventarnummer, Hypothese, Stichprobenbias.
 - [M10-L2 – Ichnologie und fossiles Verhalten](30-M10-L02.md)
 - [M10-L3 – Stabile Isotope und Paläoklima](30-M10-L03.md)
 - [M10-L4 – Quantitative Forschungsmodelle und Nachweiswahrscheinlichkeit](30-M10-L04.md)
+
+### M11 – Quantitative Evolutionsforschung {#M11}
+
+- [M11-L1 – Fossilkalibrierung und molekulare Uhren](30-M11-L01.md)
+- [M11-L2 – Morphoraum und morphologische Disparität](30-M11-L02.md)
+
+- [M11-L3 – Bayes-Phylogenetik und fossile Endtaxa](30-M11-L03.md)
+- [M11-L4 – Geometrische Morphometrie und Prokrustes-Analyse](30-M11-L04.md)
+
+### M12 – Funktion und Lebensräume fossiler Organismen {#M12}
+
+- [M12-L1 – Fossile Biomechanik und Kieferhebel](30-M12-L01.md)
+- [M12-L2 – Fazies, Ablagerungssequenzen und Fossilgemeinschaften](30-M12-L02.md)
+
+### M13 – Quartäre Archive und molekulare Paläobiologie {#M13}
+
+- [M13-L1 – Quartäre Pollenarchive und quantitative Vegetationsrekonstruktion](30-M13-L01.md)
+- [M13-L2 – Paläogenetik, DNA-Erhaltung und Evidenzbewertung](30-M13-L02.md)
+
+### M14 – Systematik mariner Wirbelloser {#M14}
+
+- [M14-L1 – Stachelhäuter: Skelettmerkmale und Erhaltungsbias](30-M14-L01.md)
+- [M14-L2 – Korallen, Bryozoen und fossile Karbonatgemeinschaften](30-M14-L02.md)
 
 ## Kursbegleitung {#S3}
 

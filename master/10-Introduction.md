@@ -2,9 +2,9 @@
 document_id: "university_paleontology_de:introduction"
 series_id: "university_paleontology_de:_index"
 series_part: 1
-document_version: "1.0.0"
+document_version: "1.0.1"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 title: "Einführung in das Fach Paläontologie"
 author: "Stephan Kühn"
 document_type: "Einführung"
@@ -45,7 +45,7 @@ Dokumentiere Fundkontext, Maßstab, Schichtbeziehungen und Erhaltung vor der Deu
 
 ## Anwendungen {#S6}
 
-Kurzlebige, verbreitete Leitfossilien helfen bei der Zuordnung von Schichten. Fossile Pflanzengesellschaften, Mikroorganismen und Sedimente tragen zur Rekonstruktion früherer Klimata bei. Museumssammlungen sichern Exemplare und Herkunftsdaten für spätere Überprüfungen. Vergleiche von Krisen und Erholung erfordern die Kontrolle von Zeitauflösung und Überlieferungsfiltern.
+Leitfossilien mit kurzer stratigraphischer Reichweite und weiter geografischer Verbreitung erleichtern die Korrelation von Schichten. Entscheidend ist der Zeitraum, in dem das Taxon vorkam, nicht die Lebensdauer eines einzelnen Organismus. Fossile Pflanzengesellschaften, Mikroorganismen und Sedimente tragen zur Rekonstruktion früherer Klimata bei. Museumssammlungen sichern Exemplare und Herkunftsdaten für spätere Überprüfungen. Vergleiche von Krisen und Erholung erfordern die Kontrolle von Zeitauflösung und Überlieferungsfiltern.
 
 ## Beziehungen zu Nachbardisziplinen {#S7}
 
